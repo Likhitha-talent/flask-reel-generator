@@ -1,0 +1,14 @@
+file 'pic1.jpeg'
+duration 1
+file 'pic2.jpeg'
+duration 1
+file 'pic3.jpeg'
+duration 1
+file 'pic4.jpeg'
+duration 1
+file 'pic5.jpeg'
+duration 1
+file 'pic6.jpeg'
+duration 1
+file 'pic7.jpeg'
+duration 1
